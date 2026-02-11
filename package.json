@@ -1,0 +1,19 @@
+{
+  "name": "flow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-powered hierarchical diagram generation platform",
+  "license": "AGPL-3.0",
+  "scripts": {
+    "dev": "nx run-many -t dev",
+    "build": "nx run-many -t build",
+    "lint": "nx run-many -t lint",
+    "test": "nx run-many -t test"
+  },
+  "devDependencies": {
+    "@nx/js": "^22.4.5",
+    "nx": "^22.4.5",
+    "typescript": "^5.0.0"
+  },
+  "packageManager": "pnpm@10.28.0"
+}
